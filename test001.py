@@ -5,5 +5,6 @@
 
 
 y = 1 + 4
-
-print(y)
+x = 1 + 9
+z = x + y
+print(z)
